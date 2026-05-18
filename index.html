@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cineverse</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="navbar">
+
+            <div class="logo">
+                <span>Cine</span><span>Verse</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#korean">K-drama</a></li>
+                <li><a href="#trending">Trending</a></li>
+                <li><a href="#mylist">My List</a></li>
+            </ul>
+
+            <div class="nav-right">
+
+                <div class="search-box">
+                    <input type="text" placeholder="Search movies...">
+                </div>
+
+              <button class="signin-btn" id="signupBtn">
+    Sign In
+</button>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+<div class="signup-popup" id="signupForm">
+
+    <div class="signup-box">
+
+        <span class="close-btn">&times;</span>
+
+        <h2>Create Account</h2>
+
+        <p>Join CineVerse and start streaming.</p>
+
+        <form>
+
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-box">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Password" required>
+            </div>
+
+            <div class="input-box">
+                <input type="tel" placeholder="Phone Number" required>
+            </div>
+
+            <div class="input-box">
+                <select required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="checkbox-area">
+                <input type="checkbox" required>
+                <label>I agree to the Terms & Conditions</label>
+            </div>
+
+            <button type="submit" class="create-btn">
+                Create Account
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+    <section id="home">
+
+        <div class="hero-content">
+
+            <p class="top-tag">
+                #1 PLATFORM FOR MOVIE LOVERS
+            </p>
+
+            <h1>
+                Unlimited Movies, <br>
+                TV Shows & Anime <br>
+                In One Universe.
+            </h1>
+
+            <p class="hero-description">
+                Dive into the world of cinematic storytelling with 
+                blockbuster movies, trending series, and timeless classics. 
+                Stream anytime, anywhere with CineVerse.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="watch-btn">▶ Watch Now</button>
+
+                <button class="explore-btn">Explore Library</button>
+
+            </div>
+
+            <div class="movie-stats">
+
+                <div class="stat-card">
+                    <h2>10K+</h2>
+                    <p>Movies</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>4K</h2>
+                    <p>Ultra HD</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>24/7</h2>
+                    <p>Streaming</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="movies">
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Most Watched Movies</h2>
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+                <img 
+src="image/image1.jpg" 
+class="movie-img"
+data-id="1022789"
+data-type="movie"
+alt="inside out"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image2.avif" 
+class="movie-img"
+data-id="533535"
+data-type="movie"
+alt="deadpool and wovlerine"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image3.jpg" 
+class="movie-img"
+data-id="693134"
+data-type="movie"
+alt="dune 2"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image4.jpg" 
+class="movie-img"
+data-id="241367"
+data-type="movie"
+alt="moana"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image5.jpg" 
+class="movie-img"
+data-id="502356"
+data-type="movie"
+alt="super bros"
+>
+            </div>
+
+            <div class="movie-card">
+               <img 
+src="image/image6.jpg" 
+class="movie-img"
+data-id="980477"
+data-type="movie"
+alt="nezha2"
+>
+            </div>
+            <div class="movie-card">
+                <img 
+src="image/image7.jpg" 
+class="movie-img"
+data-id="1084242"
+data-type="movie"
+alt="zootopia2"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image8.jpg" 
+class="movie-img"
+data-id="803796"
+data-type="movie"
+alt="kpopdemon hunter"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image9.jpg" 
+class="movie-img"
+data-id="402431"
+data-type="movie"
+alt="wicked"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/image10.avif" 
+class="movie-img"
+data-id="83533"
+data-type="movie"
+alt="avatar"
+>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Trending TV Shows</h2>
+
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+                <img 
+    src="image/tvshow1.jpg" 
+    class="movie-img"
+    data-id="119051"
+    data-type="tv"
+    alt="wednesday"
+    >
+            </div>
+
+            <div class="movie-card">
+               <img 
+    src="image/tvshow2.jpg" 
+    class="movie-img"
+    data-id="66732"
+    data-type="tv"
+    alt="stranger things"
+    >
+            </div>
+
+            <div class="movie-card">
+                <img 
+    src="image/tvshow3.jpeg" 
+    class="movie-img"
+    data-id="91239"
+    data-type="tv"
+    alt="bridgeton"
+    >
+            </div>
+
+            <div class="movie-card">
+               <img 
+    src="image/tvshow4.webp" 
+    class="movie-img"
+    data-id="116799"
+    data-type="tv"
+    alt="The Lincoln Lawyerin"
+    >
+            </div>
+
+            <div class="movie-card">
+                <img 
+    src="image/tvshow5.avif" 
+    class="movie-img"
+    data-id="95557"
+    data-type="tv"
+    alt="INVINCIBLE"
+    >  </div>
+
+            <div class="movie-card">
+               <img 
+    src="image/tvshow6.jpg" 
+    class="movie-img"
+    data-id="195670"
+    data-type="tv"
+    alt="xokitty"
+    >
+            </div>
+
+            <div class="movie-card">
+                <img 
+    src="image/tvshow7.jpeg" 
+    class="movie-img"
+    data-id="94997"
+    data-type="tv"
+    alt="House of the Dragon"
+    >
+            </div>
+
+            <div class="movie-card">
+               <img 
+    src="image/tvshow8.jpg" 
+    class="movie-img"
+    data-id="117581"
+    data-type="tv"
+    alt="Ginny & Georgia"
+    >
+            </div>
+
+            <div class="movie-card">
+                <img 
+    src="image/tvshow9.avif" 
+    class="movie-img"
+    data-id="83867"
+    data-type="tv"
+    alt="andor"
+    >
+            </div>
+
+            <div class="movie-card">
+                <img 
+    src="image/tvshow10.webp" 
+    class="movie-img"
+    data-id="194766"
+    data-type="tv"
+    alt="the summer i turned pretty"
+    >
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Historical Movies</h2>
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+                <div class="movie-card">
+    <img 
+    src="image/history1.jpg" 
+    class="movie-img"
+    data-id="558449"
+    data-type="movie"
+    alt="Gladiator II"
+    >
+</div>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/history2.jpg"
+class="movie-img"
+data-id="1495"
+data-type="movie"
+alt="Kingdom of Heaven"
+>
+            </div>
+
+            <div class="movie-card">
+               <img 
+src="image/history3.jpg"
+class="movie-img"
+data-id="44217"
+data-type="tv"
+alt="Vikings"
+>
+            </div>
+
+            <div class="movie-card">
+               <img 
+src="image/history4.jpg"
+class="movie-img"
+data-id="75820"
+data-type="tv"
+alt="Mr Sunshine"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/history5.jpg"
+class="movie-img"
+data-id="66433"
+data-type="tv"
+alt="Scarlet Heart"
+>
+            </div>
+            <div class="movie-card">
+                <img 
+src="image/history6.webp"
+class="movie-img"
+data-id="66496"
+data-type="tv"
+alt="Hwarang"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/history7.jpg"
+class="movie-img"
+data-id="135157"
+data-type="tv"
+alt="Alchemy of Souls"
+>
+
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/history8.jpg"
+class="movie-img"
+data-id="90761"
+data-type="tv"
+alt="The Untamed"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/history9.jpg"
+class="movie-img"
+data-id="69316"
+data-type="tv"
+alt="Eternal Love"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/history10.jpg"
+class="movie-img"
+data-id="81821"
+data-type="tv"
+alt="100 Days My Prince"
+>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="korean">
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Romantic K-Dramas</h2>
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+                <img 
+src="image/drama1.jpg"
+class="movie-img"
+data-id="94796"
+data-type="tv"
+alt="Crash Landing On You"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/drama2.webp"
+class="movie-img"
+data-id="215720"
+data-type="tv"
+alt="Queen of Tears"
+>
+            </div>
+
+            <div class="movie-card">
+               <img 
+src="image/drama3.jpg"
+class="movie-img"
+data-id="230923"
+data-type="tv"
+alt="Lovely Runner"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/drama4.jpg"
+class="movie-img"
+data-id="129888"
+data-type="tv"
+alt="Goblin"
+>
+
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/drama5.jpg"
+class="movie-img"
+data-id="154825"
+data-type="tv"
+alt="Business Proposal"
+>
+            </div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama6.webp"
+   class="movie-img"
+   data-id="146585"
+   data-type="tv"
+   alt="Twenty Five Twenty One"
+   >
+</div>
+
+            <div class="movie-card">
+                <img 
+src="image/drama7.jpg"
+class="movie-img"
+data-id="219246"
+data-type="tv"
+alt="When Life Gives You Tangerines"
+>
+            </div>
+
+            <div class="movie-card">
+                <img 
+src="image/drama8.webp"
+class="movie-img"
+data-id="128883"
+data-type="tv"
+alt="Hometown Cha Cha Cha"
+>
+            </div>
+
+            <div class="movie-card">
+               <img 
+src="image/drama9.webp"
+class="movie-img"
+data-id="65143"
+data-type="tv"
+alt="Descendants of the Sun"
+>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Fantasy K-Dramas</h2>
+
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+   <img 
+   src="image/drama10.jpg"
+   class="movie-img"
+   data-id="90447"
+   data-type="tv"
+   alt="Hotel Del Luna"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama11.jpg"
+   class="movie-img"
+   data-id="74682"
+   data-type="tv"
+   alt="I'm Not a Robot"
+   >
+</div>
+            <div class="movie-card">
+   <img 
+   src="image/drama12.jpg"
+   class="movie-img"
+   data-id="68814"
+   data-type="tv"
+   alt="Strong Woman Do Bong Soon"
+   >
+</div>
+
+           <div class="movie-card">
+   <img 
+   src="image/drama13.jpg"
+   class="movie-img"
+   data-id="114118"
+   data-type="tv"
+   alt="My Roommate is a Gumiho"
+   >
+</div>
+
+           <div class="movie-card">
+   <img 
+   src="image/drama14.jpg"
+   class="movie-img"
+   data-id="67018"
+   data-type="tv"
+   alt="Legend of the Blue Sea"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama15.jpg"
+   class="movie-img"
+   data-id="233742"
+   data-type="tv"
+   alt="Newtopia"
+   >
+</div>
+<div class="movie-card">
+   <img 
+   src="image/drama16.jpg"
+   class="movie-img"
+   data-id="218539"
+   data-type="tv"
+   alt="My Demon"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama17.jpg"
+   class="movie-img"
+   data-id="92779"
+   data-type="tv"
+   alt="My Girlfriend is an Alien"
+   >
+</div>
+
+<div class="movie-card">
+   <img 
+   src="image/drama18.jpg"
+   class="movie-img"
+   data-id="96648"
+   data-type="tv"
+   alt="Sweet Home"
+   >
+</div>
+
+<div class="movie-card">
+   <img 
+   src="image/drama19.jpg"
+   class="movie-img"
+   data-id="99966"
+   data-type="tv"
+   alt="All of Us Are Dead"
+   >
+</div>
+
+    </div>
+
+
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Top Recommendations</h2>
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+   <img 
+   src="image/drama20.jpg"
+   class="movie-img"
+   data-id="253905"
+   data-type="tv"
+   alt="When the Phone Rings"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama21.jpg"
+   class="movie-img"
+   data-id="117376"
+   data-type="tv"
+   alt="Vincenzo"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama22.jpg"
+   class="movie-img"
+   data-id="61611"
+   data-type="tv"
+   alt="Pinocchio"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama23.jpg"
+   class="movie-img"
+   data-id="66330"
+   data-type="tv"
+   alt="W Two Worlds"
+   >
+</div>
+
+           <div class="movie-card">
+   <img 
+   src="image/drama24.jpg"
+   class="movie-img"
+   data-id="116386"
+   data-type="tv"
+   alt="Doom at Your Service"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama25.jpg"
+   class="movie-img"
+   data-id="222233"
+   data-type="tv"
+   alt="Doctor Slump"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama26.jpg"
+   class="movie-img"
+   data-id="110316"
+   data-type="tv"
+   alt="Alice in Borderland"
+   >
+</div>
+
+            <div class="movie-card">
+   <img 
+   src="image/drama27.jpg"
+   class="movie-img"
+   data-id="285838"
+   data-type="tv"
+   alt="If Wishes could kill"
+   >
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="trending">
+
+    <div class="category">
+
+        <div class="category-header">
+            <h2 class="section-title">Block buster hits</h2>
+        </div>
+
+        <div class="movies-scroll">
+
+            <div class="movie-card">
+  <img 
+    src="image/trend1.webp"
+    class="movie-img"
+    data-id="857598"
+    data-type="movie"
+    alt="Pushpa 2"
+  >
+</div>
+
+            <div class="movie-card">
+  <img 
+    src="image/trend2.jpg"
+    class="movie-img"
+    data-id="811051"
+    data-type="movie"
+    alt="Kalki 2898 AD"
+  >
+</div>
+
+            <div class="movie-card">
+  <img 
+    src="image/trend3.jpg"
+    class="movie-img"
+    data-id="1112426"
+    data-type="movie"
+    alt="Stree 2"
+  >
+</div>
+
+            <div class="movie-card">
+  <img 
+    src="image/trend4.jpg"
+    class="movie-img"
+    data-id="811941"
+    data-type="movie"
+    alt="Devara"
+  >
+</div>
+
+            <div class="movie-card">
+  <img 
+    src="image/trend5.jpg"
+    class="movie-img"
+    data-id="1129608"
+    data-type="movie"
+    alt="The Greatest of All Time"
+  >
+</div>
+            <div class="movie-card">
+  <img 
+    src="image/trend6.jpg"
+    class="movie-img"
+    data-id="1196943"
+    data-type="movie"
+    alt="Chhaava"
+  >
+</div>
+
+            <div class="movie-card">
+  <img 
+    src="image/trend7.jpg"
+    class="movie-img"
+    data-id="869760"
+    data-type="movie"
+    alt="Hanuman"
+  >
+</div>
+
+
+            <div class="movie-card">
+  <img 
+    src="image/trend8.jpg"
+    class="movie-img"
+    data-id="1582770"
+    data-type="movie"
+    alt="Dhurandhar 2"
+  >
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+<div class="movie-popup" id="moviePopup">
+
+    <div class="popup-content">
+
+        <span class="close-popup">&times;</span>
+
+        <img id="popupPoster" src="" alt="">
+
+        <h2 id="popupTitle"></h2>
+
+        <p id="popupRating"></p>
+
+        <p id="popupDescription"></p>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
